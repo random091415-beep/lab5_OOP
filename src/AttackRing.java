@@ -1,0 +1,32 @@
+public class AttackRing implements Ring {
+
+    @Override
+    public String aname() {
+        return "Attack Ring";
+    }
+
+    @Override
+    public int getHPBonus() {
+        return 0;
+    }
+
+    @Override
+    public int getAttackBonus() {
+        return 10;
+    }
+
+    @Override
+    public int getDefenseBonus() {
+        return 0;
+    }
+
+    @Override
+    public int getMagicBonus() {
+        return 0;
+    }
+
+    @Override
+    public int getSpeedBonus() {
+        return 0;
+    }
+}
