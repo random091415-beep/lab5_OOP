@@ -1,0 +1,520 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="8ycGgFv2DRhO0aEPX41y">
+    <mxGraphModel dx="859" dy="656" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lDjIduWYRpexMfSuw8oG-1" parent="1" style="shape=table;tableRender=collapsed;childLayout=tableLayout;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="Specifications" vertex="1">
+          <mxGeometry height="4890" width="730" x="60" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-2" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="attack(RPGCharacter target)" vertex="1">
+          <mxGeometry height="220" width="730" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-3" parent="lDjIduWYRpexMfSuw8oG-2" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;strokeColor=inherit;connectable=0;fillColor=none;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="Preconditions" vertex="1">
+          <mxGeometry height="220" width="230" x="40" as="geometry">
+            <mxRectangle height="220" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-18" parent="lDjIduWYRpexMfSuw8oG-3" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;ต้องมี target&lt;/li&gt;&lt;li&gt;คนโจมตีต้องยังไม่ตาย&lt;/li&gt;&lt;li&gt;คนโดนโจมตีต้องยังไม่ตาย&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-4" parent="lDjIduWYRpexMfSuw8oG-2" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;strokeColor=inherit;connectable=0;fillColor=none;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;align=center;rounded=1;roundedPerimeter=1;" value="Postconditions" vertex="1">
+          <mxGeometry height="220" width="230" x="270" as="geometry">
+            <mxRectangle height="220" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-19" parent="lDjIduWYRpexMfSuw8oG-4" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;Hp คนโดนโจมตีลดตาม Dmg&lt;/li&gt;&lt;li&gt;Hp คนโดนโจมตีไม่น้อยกว่า 0&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-5" parent="lDjIduWYRpexMfSuw8oG-2" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;strokeColor=inherit;connectable=0;fillColor=none;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="Side effects" vertex="1">
+          <mxGeometry height="220" width="230" x="500" as="geometry">
+            <mxRectangle height="220" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-20" parent="lDjIduWYRpexMfSuw8oG-5" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;Hp target เปลี่ยน&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-6" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="String cname();" vertex="1">
+          <mxGeometry height="224" width="730" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-7" parent="lDjIduWYRpexMfSuw8oG-6" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="224" width="230" x="40" as="geometry">
+            <mxRectangle height="224" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-8" parent="lDjIduWYRpexMfSuw8oG-6" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="224" width="230" x="270" as="geometry">
+            <mxRectangle height="224" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-28" parent="lDjIduWYRpexMfSuw8oG-8" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;คืนค่า String ที่เป็นชื่อตัวละคร&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-9" parent="lDjIduWYRpexMfSuw8oG-6" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="224" width="230" x="500" as="geometry">
+            <mxRectangle height="224" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-10" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;textShadow=0;fontColor=#000000;rounded=1;roundedPerimeter=1;" value="int currentSomething();" vertex="1">
+          <mxGeometry height="223" width="730" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-11" parent="lDjIduWYRpexMfSuw8oG-10" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="223" width="230" x="40" as="geometry">
+            <mxRectangle height="223" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-12" parent="lDjIduWYRpexMfSuw8oG-10" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="223" width="230" x="270" as="geometry">
+            <mxRectangle height="223" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-33" parent="lDjIduWYRpexMfSuw8oG-12" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;คืนค่า Something ตามชื่อ&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-13" parent="lDjIduWYRpexMfSuw8oG-10" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="223" width="230" x="500" as="geometry">
+            <mxRectangle height="223" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-14" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void equip(Accessory a);" vertex="1">
+          <mxGeometry height="223" width="730" y="707" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-15" parent="lDjIduWYRpexMfSuw8oG-14" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="223" width="230" x="40" as="geometry">
+            <mxRectangle height="223" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-34" parent="lDjIduWYRpexMfSuw8oG-15" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;a != null&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;ตัวละครยังมีชีวิตอยู่&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-16" parent="lDjIduWYRpexMfSuw8oG-14" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="223" width="230" x="270" as="geometry">
+            <mxRectangle height="223" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-35" parent="lDjIduWYRpexMfSuw8oG-16" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;อุปกรณ์ถูกเพิ่มเข้าสู่ Character&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;ค่าสถานะเพิ่มขึ้นตามโบนัสของ Accessory&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-17" parent="lDjIduWYRpexMfSuw8oG-14" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="223" width="230" x="500" as="geometry">
+            <mxRectangle height="223" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-36" parent="lDjIduWYRpexMfSuw8oG-17" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;stats บางอย่างเปลี่ยนแปลง&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-29" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void unequip(Accessory a);" vertex="1">
+          <mxGeometry height="223" width="730" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-30" parent="lDjIduWYRpexMfSuw8oG-29" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="223" width="230" x="40" as="geometry">
+            <mxRectangle height="223" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-41" parent="lDjIduWYRpexMfSuw8oG-30" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;a != null&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;ตัวละครยังมีชีวิตอยู่&lt;/li&gt;&lt;li&gt;Accessory ถูกสวมใส่อยู่&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-31" parent="lDjIduWYRpexMfSuw8oG-29" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="223" width="230" x="270" as="geometry">
+            <mxRectangle height="223" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-42" parent="lDjIduWYRpexMfSuw8oG-31" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;Accessory ถูกถอดออก&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;โบนัสสถานะถูกลบออก&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-32" parent="lDjIduWYRpexMfSuw8oG-29" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="223" width="230" x="500" as="geometry">
+            <mxRectangle height="223" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-43" parent="lDjIduWYRpexMfSuw8oG-32" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;ค่าสถานะลดลงตามโบนัสของ Accessory&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-37" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void DMG_Receive(int damage);" vertex="1">
+          <mxGeometry height="257" width="730" y="1153" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-38" parent="lDjIduWYRpexMfSuw8oG-37" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="40" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-44" parent="lDjIduWYRpexMfSuw8oG-38" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;damage &amp;gt;= 0&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-39" parent="lDjIduWYRpexMfSuw8oG-37" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="270" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-45" parent="lDjIduWYRpexMfSuw8oG-39" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;HP ลดลงตาม damage&lt;/span&gt;&lt;/li&gt;&lt;li&gt;HP ไม่ต่ำกว่า 0&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-40" parent="lDjIduWYRpexMfSuw8oG-37" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="500" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-46" parent="lDjIduWYRpexMfSuw8oG-40" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;HP เปลี่ยนแปลง&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-47" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void levelUp();" vertex="1">
+          <mxGeometry height="257" width="730" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-48" parent="lDjIduWYRpexMfSuw8oG-47" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="40" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-49" parent="lDjIduWYRpexMfSuw8oG-47" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="270" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-59" parent="lDjIduWYRpexMfSuw8oG-49" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;Level เพิ่มขึ้น 1&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;ค่าสถานะพื้นฐานเพิ่มขึ้น&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-50" parent="lDjIduWYRpexMfSuw8oG-47" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="500" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-60" parent="lDjIduWYRpexMfSuw8oG-50" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;stats เปลี่ยนแปลง&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-51" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="boolean isAlive();" vertex="1">
+          <mxGeometry height="257" width="730" y="1667" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-52" parent="lDjIduWYRpexMfSuw8oG-51" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="40" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-53" parent="lDjIduWYRpexMfSuw8oG-51" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="270" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-61" parent="lDjIduWYRpexMfSuw8oG-53" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;คืนค่า true หาก HP &amp;gt; 0&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;คืนค่า false หาก HP &amp;lt;= 0&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="10" y="73" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-54" parent="lDjIduWYRpexMfSuw8oG-51" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="500" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-55" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void guard();" vertex="1">
+          <mxGeometry height="257" width="730" y="1924" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-56" parent="lDjIduWYRpexMfSuw8oG-55" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="40" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-62" parent="lDjIduWYRpexMfSuw8oG-56" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;ตัวละครยังมีชีวิต&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-57" parent="lDjIduWYRpexMfSuw8oG-55" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="270" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-63" parent="lDjIduWYRpexMfSuw8oG-57" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;ตัวละครอยู่ในสถานะ Guard&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="10" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-58" parent="lDjIduWYRpexMfSuw8oG-55" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="500" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-64" parent="lDjIduWYRpexMfSuw8oG-58" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;ความเสียหายครั้งถัดไปอาจลดลง&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-65" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void modifySomething(int amount);" vertex="1">
+          <mxGeometry height="257" width="730" y="2181" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-66" parent="lDjIduWYRpexMfSuw8oG-65" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="40" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-67" parent="lDjIduWYRpexMfSuw8oG-65" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="270" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-69" parent="lDjIduWYRpexMfSuw8oG-67" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;Something&amp;nbsp;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;เพิ่มหรือลดตาม amount&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-68" parent="lDjIduWYRpexMfSuw8oG-65" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="500" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-70" parent="lDjIduWYRpexMfSuw8oG-68" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;ค่า Something เปลี่ยน&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="10" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-71" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void status(); " vertex="1">
+          <mxGeometry height="257" width="730" y="2438" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-72" parent="lDjIduWYRpexMfSuw8oG-71" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="40" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-73" parent="lDjIduWYRpexMfSuw8oG-71" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="270" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-79" parent="lDjIduWYRpexMfSuw8oG-73" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;ข้อมูลสถานะถูกแสดงให้ผู้เล่นเห็น&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-74" parent="lDjIduWYRpexMfSuw8oG-71" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="257" width="230" x="500" as="geometry">
+            <mxRectangle height="257" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-80" parent="lDjIduWYRpexMfSuw8oG-74" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;มีการแสดงผลทางหน้าจอหรือ Console&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-75" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void lightningStrike(RPGCharacter target);" vertex="1">
+          <mxGeometry height="325" width="730" y="2695" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-76" parent="lDjIduWYRpexMfSuw8oG-75" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="325" width="230" x="40" as="geometry">
+            <mxRectangle height="325" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-81" parent="lDjIduWYRpexMfSuw8oG-76" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;target != null&lt;/span&gt;&lt;/li&gt;&lt;li&gt;Warrior ยังมีชีวิต&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-77" parent="lDjIduWYRpexMfSuw8oG-75" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="325" width="230" x="270" as="geometry">
+            <mxRectangle height="325" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-82" parent="lDjIduWYRpexMfSuw8oG-77" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;target ได้รับความเสียหาย&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;target ลด def&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="10" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-78" parent="lDjIduWYRpexMfSuw8oG-75" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="325" width="230" x="500" as="geometry">
+            <mxRectangle height="325" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-83" parent="lDjIduWYRpexMfSuw8oG-78" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;HP Def ของ target ลดลง&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="10" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-84" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void quickReflexes();" vertex="1">
+          <mxGeometry height="270" width="730" y="3020" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-85" parent="lDjIduWYRpexMfSuw8oG-84" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="270" width="230" x="40" as="geometry">
+            <mxRectangle height="270" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-112" parent="lDjIduWYRpexMfSuw8oG-85" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;Warrior ยังมีชีวิต&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-86" parent="lDjIduWYRpexMfSuw8oG-84" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="270" width="230" x="270" as="geometry">
+            <mxRectangle height="270" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-114" parent="lDjIduWYRpexMfSuw8oG-86" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;Speed Def เพิ่มขึ้น&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-87" parent="lDjIduWYRpexMfSuw8oG-84" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="270" width="230" x="500" as="geometry">
+            <mxRectangle height="270" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-115" parent="lDjIduWYRpexMfSuw8oG-87" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;Speed Def เปลี่ยนแปลง&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-88" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void cleavingLight(RPGCharacter target);" vertex="1">
+          <mxGeometry height="320" width="730" y="3290" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-89" parent="lDjIduWYRpexMfSuw8oG-88" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="40" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-113" parent="lDjIduWYRpexMfSuw8oG-89" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;target != null&lt;/span&gt;&lt;/li&gt;&lt;li&gt;Warrior ยังมีชีวิต&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-90" parent="lDjIduWYRpexMfSuw8oG-88" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="270" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-116" parent="lDjIduWYRpexMfSuw8oG-90" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;target ได้รับความเสียหายรุนแรง&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-91" parent="lDjIduWYRpexMfSuw8oG-88" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="500" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-117" parent="lDjIduWYRpexMfSuw8oG-91" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;HP ของ target ลดลง&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-92" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void vollzanbel(RPGCharacter target);" vertex="1">
+          <mxGeometry height="320" width="730" y="3610" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-93" parent="lDjIduWYRpexMfSuw8oG-92" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="40" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-118" parent="lDjIduWYRpexMfSuw8oG-93" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;target != null&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;Mage ยังมีชีวิต&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-94" parent="lDjIduWYRpexMfSuw8oG-92" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="270" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-119" parent="lDjIduWYRpexMfSuw8oG-94" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;target ได้รับความเสียหาย&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;Defense ของ target ลดลง&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-95" parent="lDjIduWYRpexMfSuw8oG-92" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="500" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-120" parent="lDjIduWYRpexMfSuw8oG-95" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;HP ของ target ลดลง&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;Defense ของ target เปลี่ยน&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-96" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void judrajim(RPGCharacter target);" vertex="1">
+          <mxGeometry height="320" width="730" y="3930" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-97" parent="lDjIduWYRpexMfSuw8oG-96" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="40" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-121" parent="lDjIduWYRpexMfSuw8oG-97" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;target != null&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;Mage ยังมีชีวิต&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-98" parent="lDjIduWYRpexMfSuw8oG-96" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="270" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-123" parent="lDjIduWYRpexMfSuw8oG-98" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;target ได้รับความเสียหาย&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;speed ของ target ลดลง&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-99" parent="lDjIduWYRpexMfSuw8oG-96" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="500" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-124" parent="lDjIduWYRpexMfSuw8oG-99" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;HP ของ target ลดลง&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;speed ของ target เปลี่ยน&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-100" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void zoltrakk(RPGCharacter target);" vertex="1">
+          <mxGeometry height="320" width="730" y="4250" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-101" parent="lDjIduWYRpexMfSuw8oG-100" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="40" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-122" parent="lDjIduWYRpexMfSuw8oG-101" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;target != null&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;Mage ยังมีชีวิต&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-102" parent="lDjIduWYRpexMfSuw8oG-100" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="270" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-125" parent="lDjIduWYRpexMfSuw8oG-102" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;target ได้รับความเสียหายเวท&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-103" parent="lDjIduWYRpexMfSuw8oG-100" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="500" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-126" parent="lDjIduWYRpexMfSuw8oG-103" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;HP ของ target ลดลง&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="30" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-104" parent="lDjIduWYRpexMfSuw8oG-1" style="shape=tableRow;horizontal=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;dropTarget=0;fontStyle=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;startSize=40;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" value="void magicBarrier();" vertex="1">
+          <mxGeometry height="320" width="730" y="4570" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-105" parent="lDjIduWYRpexMfSuw8oG-104" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="40" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-127" parent="lDjIduWYRpexMfSuw8oG-105" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;Mage ยังมีชีวิต&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-106" parent="lDjIduWYRpexMfSuw8oG-104" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="270" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-128" parent="lDjIduWYRpexMfSuw8oG-106" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;Def เพิ่มขึ้น&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-107" parent="lDjIduWYRpexMfSuw8oG-104" style="swimlane;swimlaneHead=0;swimlaneBody=0;fontStyle=0;connectable=0;strokeColor=inherit;fillColor=none;startSize=0;collapsible=0;recursiveResize=0;expand=0;fontSize=16;rounded=1;roundedPerimeter=1;" vertex="1">
+          <mxGeometry height="320" width="230" x="500" as="geometry">
+            <mxRectangle height="320" width="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-129" parent="lDjIduWYRpexMfSuw8oG-107" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontSize=13;fontColor=#2B2520;multiple=0;rounded=1;roundedPerimeter=1;" value="&lt;ol&gt;&lt;li&gt;&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;Def เปลี่ยนแปลง&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="130" width="190" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-108" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;strokeWidth=1;fontSize=13;fillColor=#dae8fc;rounded=1;roundedPerimeter=1;arcSize=24;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;What Was Done Well&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="325" x="70" y="5060" as="geometry">
+            <mxRectangle height="30" width="70" x="100" y="5010" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-109" parent="lDjIduWYRpexMfSuw8oG-108" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#2B2520;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;รองรับ Polymorphism&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="325" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-110" parent="lDjIduWYRpexMfSuw8oG-108" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#2B2520;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;ขยายอาชีพและอุปกรณ์ได้ง่าย&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="325" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-111" parent="lDjIduWYRpexMfSuw8oG-108" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#2B2520;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;โครงสร้างเหมาะสำหรับ RPG ขนาดเล็กถึงกลาง&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="325" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-138" edge="1" parent="1" source="lDjIduWYRpexMfSuw8oG-131" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.005;entryY=0.633;entryDx=0;entryDy=0;strokeColor=#8A7766;strokeWidth=1.25;fontSize=11;fontColor=#66574A;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="lDjIduWYRpexMfSuw8oG-137">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-139" edge="1" parent="1" source="lDjIduWYRpexMfSuw8oG-131" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A7766;strokeWidth=1.25;fontSize=11;fontColor=#66574A;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="5390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-142" edge="1" parent="1" source="lDjIduWYRpexMfSuw8oG-131" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A7766;strokeWidth=1.25;fontSize=11;fontColor=#66574A;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="lDjIduWYRpexMfSuw8oG-141">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-131" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#d79b00;strokeWidth=1;fontSize=13;fillColor=#ffe6cc;rounded=1;roundedPerimeter=1;arcSize=24;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;What Could Be Improved&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="325" x="70" y="5330" as="geometry">
+            <mxRectangle height="30" width="70" x="100" y="5010" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-132" parent="lDjIduWYRpexMfSuw8oG-131" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#2B2520;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;div style=&quot;line-height: 20px;&quot;&gt;ลดจำนวน Method ใน Interface&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="325" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-133" parent="lDjIduWYRpexMfSuw8oG-131" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#2B2520;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;เพิ่มระบบ Mana และ Status Effect&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="325" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-134" parent="lDjIduWYRpexMfSuw8oG-131" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#2B2520;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;รองรับ Cooldown และ turn ในอนาคต&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="325" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-137" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#D6B07A;strokeWidth=1;arcSize=24;fontSize=13;fontColor=#2B2520;fillColor=#FBF2E3;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;li&gt;Interface เริ่มรับผิดชอบหลายหน้าที่&lt;/li&gt;&lt;li&gt;ทำให้ Class ที่ Implement ต้องเขียน Method จำนวนมาก&lt;/li&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="290" x="450" y="5240" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-140" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#D6B07A;strokeWidth=1;arcSize=24;fontSize=13;fontColor=#2B2520;fillColor=#FBF2E3;align=left;" value="&lt;div style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;li&gt;มีสกิลเยอะแต่ไม่มีการกำหนดข้อจำกัด&lt;/li&gt;&lt;li&gt;ทำให้แทบไม่มีความจำเป็นต้องใช้ attack หริอ guard&lt;/li&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="290" x="450" y="5350" as="geometry" />
+        </mxCell>
+        <mxCell id="lDjIduWYRpexMfSuw8oG-141" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#D6B07A;strokeWidth=1;arcSize=24;fontSize=13;fontColor=#2B2520;fillColor=#FBF2E3;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;&lt;li&gt;สกิลต่างๆ ไม่มีคูลดาว&lt;/li&gt;&lt;li&gt;และไม่ได้มีระบบเทิร์น&lt;/li&gt;&lt;li&gt;ทำให้ไม่มีความสมดุลในเกม&lt;/li&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="290" x="450" y="5480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
