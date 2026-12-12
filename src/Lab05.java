@@ -10,10 +10,17 @@ public class Lab05 {
 
         stark.equip(ring);
         fern.equip(bracelet);
+        stark.levelUp();
+        stark.levelUp();
+        stark.levelUp();
+        stark.levelUp();
+        stark.levelUp();
+        stark.levelUp();
 
         stark.status();
         fern.status();
 
+        stark.lightningStrike(fern);
         stark.lightningStrike(fern);
 
         fern.zoltrakk(stark);

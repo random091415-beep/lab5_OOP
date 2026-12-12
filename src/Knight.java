@@ -154,21 +154,58 @@ public class Knight implements Warrior{
         magic -= a.getMagicBonus();
         speed -= a.getSpeedBonus();
     }
-
+    /**
+     * Deals lightning damage and reduces target defense.
+     *
+     * Preconditions:
+     * - target != null
+     * - Warrior is alive
+     **
+     * Postconditions:
+     * - Target takes damage
+     * - Target defense decreases
+     *
+     * Side Effects:
+     * - Target HP and Defense change
+     */
     @Override
     public void lightningStrike(RPGCharacter target) {
 
         target.DMG_Receive(atk + 15);
         target.modifyDefense(-2);
     }
-
+    /**
+     * Increases Warrior speed and defense.
+     *
+     * Pr*conditions:
+     * - Warrior is alive
+     **
+     * Postconditions:
+     * - Speed increases
+     * - Defense increases
+     *
+     * Side Effects:
+     * - Speed and Defense values change
+     */
     @Override
     public void quickReflexes() {
 
         speed += 5;
         def += 5;
     }
-
+    /**
+     * Performs a powerful light attack.
+     *
+     * Preconditions:
+     * - target != null
+     * - Warrior is alive
+     *
+     * Postconditions:
+     * - Target receives heavy damage
+     *
+     * Side Effects:
+     * - Target HP changes
+     */
     @Override
     public void cleavingLight(RPGCharacter target) {
 

@@ -154,27 +154,76 @@ public class Wizard implements Mage {
         magic -= a.getMagicBonus();
         speed -= a.getSpeedBonus();
     }
-
+    /**
+     * Deals magic damage and reduces target attack.
+     *
+     ** Preconditions:
+     * - target != null
+     * - Mage is alive
+     *
+     * Postconditions:
+     * - Target receives damage
+     * - Target attack decreases
+     *
+     * Side Effects:
+     * - Target HP and Attack change
+     */
     @Override
     public void vollzanbel(RPGCharacter target) {
 
         target.DMG_Receive(magic + 10);
         target.modifyAttack(-2);
     }
-
+    /**
+     * Deals magic damage and reduces target speed.
+     *
+     * Preconditions:
+     * - target != null
+     * - Mage is alive
+     *
+     * Postconditions:
+     * - Target receives damage
+     * - Target speed decreases
+     *
+     * Side Effects:
+     * - Target HP and Speed change
+     */
     @Override
     public void judrajim(RPGCharacter target) {
 
         target.DMG_Receive(magic + 5);
         target.modifySpeed(-3);
     }
-
+    /**
+     * Deals magic damage to target.
+     *
+     * Preconditions:
+     * - target != null
+     * - Mage is alive
+     *
+     * Postconditions:
+     * - Target receives magic damage
+     *
+     * Side Effects:
+     * - Target HP changes
+     */
     @Override
     public void zoltrakk(RPGCharacter target) {
 
         target.DMG_Receive(magic * 2);
     }
-
+    /**
+     * Creates a magical barrier.
+     *
+     * Preconditions:
+     * - Mage is alive
+     *
+     * Postconditions:
+     * - Defense increases
+     *
+     * Side Effects:
+     * - Defense value changes
+     */
     @Override
     public void magicBarrier() {
 
